@@ -52,3 +52,7 @@ func initDB(ctx context.Context, db *sql.DB) error {
 ```
 
 Single steps can also be executed directly with `s3i.DoIf(ctx, db, condition, stmts...)`, and conditions can be composed with `Not`, `And`, and `Or`.
+
+## AI usage disclosure
+
+The code in this repository was extracted by an LLM from multiple codebases handwritten by Jacobo Tarrío.
